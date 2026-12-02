@@ -1,0 +1,21 @@
+# 系统和编辑器
+.DS_Store
+
+# 构建产物和中间文件（按项目类型只留用得到的）
+.build/
+build/
+dist/
+outputs/
+
+# 依赖和缓存
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.swiftpm/
+*.xcodeproj
+
+# 本地配置和密钥
+.env
+.env.*
+*.pem
